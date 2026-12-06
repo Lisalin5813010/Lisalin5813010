@@ -1,37 +1,27 @@
 # Hi there, I'm Yushan 👋
 
-I'm a passionate software developer with a strong interest in coding, web development, and cloud technology. I specialize in both frontend and backend development, and I am currently looking for a job as a software developer.
+I'm a **C# / .NET developer** working in the **BIM (Building Information Modeling)** space. I build desktop tools for building-services engineering — from Autodesk Revit add-ins to editors for technical product data — with a focus on clean architecture and usable, accessible interfaces.
 
-## About Me
+## 🏗️ What I'm working on
 
-- 🌱 **Learning & Exploring**: Always eager to learn new technologies and improve my skills.
-- 💻 **Coding Enthusiast**: I enjoy solving problems and building efficient solutions.
+- 🧩 **Revit add-in development** — extending Autodesk Revit with custom tools for BIM workflows using the Revit API
+- 📄 **VDI 3805 data editor** — a desktop editor for VDI 3805 product data (the German standard for exchanging building-services/MEP product data)
+- 🖥️ **WPF desktop applications** built with **MVVM** and the **WPF Application Framework (WAF)**
+- ♿ **Accessible UI design** — keyboard navigation, high-contrast / large-text modes, multilingual interfaces (English / Chinese) and speech input
 
-## Skills
+## 🛠️ Skills
 
-### Frontend Development
-- **Angular**
-- **Vue.js**
-- **Django**
+- C#, .NET, WPF, XAML, MVVM, WPF Application Framework (WAF)
+- Autodesk Revit API (add-in development)
+- System.Speech (speech-to-text), reusable WPF UserControls
 
-### Backend Development
-- **Spring Boot**
+### BIM / Building Services
+- BIM workflows in Autodesk Revit
+- VDI 3805 product data for building-services (MEP / TGA) equipment
 
-### Container technology
-- **Docker**
-## Projects
+## 📫 Get in touch
 
-Here are some of my projects:
-
-- **[Calculator-Django]**: This is a simple Django project that can perform basic operations: an authorization system, a a alculator, a student table, chart dashboard and a todo-list.
-- **[StudentRegistry-Frontend]**: This Vue.js project, StudentRegistry, features a calculator and a student table. It utilizes PostgreSQL as the database and is powered by a Spring Boot backend.
-- **[StudentRegistry-Backend]**: SpringBoot backend for StudentRegistry
-
-## Get In Touch
-
-- **LinkedIn**: https://www.linkedin.com/in/yushan-lin-7237b0127/
+- **LinkedIn**: [yushan-lin](https://www.linkedin.com/in/yushan-lin-7237b0127/)
 - **Email**: yushan.lin@outlook.de
 
-I'm currently open to job opportunities as a software developer. Feel free to reach out if you have any questions or just want to connect!
-
-Thanks for visiting my profile!
+Happy to connect and talk about C#/.NET, WPF, BIM or Revit development. Thanks for visiting my profile!
